@@ -2,20 +2,22 @@
 
 Бесплатная иллюстрированная Библия для iPhone, Android и Windows. Книги, поиск по главам и иллюстрации доступны без интернета. В приложении есть закладки, заметки и план чтения «Первые шаги по Евангелию».
 
-## Открыть или скачать «Свет Писания» 3.2.0
+## Открыть или скачать «Свет Писания» 3.2.1
 
 Выберите своё устройство. [Страница последнего выпуска](https://github.com/Fantazmus/svet-pisaniya/releases/latest)
 
 | Устройство | Ссылка |
 | --- | --- |
 | iPhone · веб-версия в Safari | [Открыть на iPhone](https://svet-pisaniya.quirkyring32768.chatgpt.site/) |
-| Телефон или планшет с Android 8 и новее | [Скачать для Android](https://github.com/Fantazmus/svet-pisaniya/releases/download/v3.2.0/Svet-Pisaniya-Android-3.2.0.apk) |
-| Компьютер с Windows x64 | [Скачать для Windows](https://github.com/Fantazmus/svet-pisaniya/releases/download/v3.2.0/Svet-Pisaniya-Windows-Setup.exe) |
-| Оба установщика и инструкция | [Svet-Pisaniya.zip](https://github.com/Fantazmus/svet-pisaniya/releases/download/v3.2.0/Svet-Pisaniya.zip) |
+| Телефон или планшет с Android 8 и новее | [Скачать для Android](https://github.com/Fantazmus/svet-pisaniya/releases/download/v3.2.1/Svet-Pisaniya-Android-3.2.1.apk) |
+| Компьютер с Windows x64 | [Скачать для Windows](https://github.com/Fantazmus/svet-pisaniya/releases/download/v3.2.1/Svet-Pisaniya-Windows-Setup.exe) |
+| Оба установщика и инструкция | [Svet-Pisaniya.zip](https://github.com/Fantazmus/svet-pisaniya/releases/download/v3.2.1/Svet-Pisaniya.zip) |
+
+В версии 3.2.1 исправлено листание на Android. Если страница занимает несколько экранов, кнопка «Далее» открывает продолжение с первой непрочитанной строки. Под номером страницы видно, какая часть открыта.
 
 На iPhone откройте ссылку в Safari. Чтобы добавить книгу на экран «Домой», нажмите «Поделиться» → «На экран „Домой“» → «Добавить».
 
-Чтобы сохранить место чтения и закладки, установите обновление поверх предыдущей версии. Для Windows требуется Microsoft Edge WebView2 Runtime. Установщик Windows выпуска 3.2.0 не имеет цифровой подписи издателя.
+Чтобы сохранить место чтения и закладки, установите обновление поверх предыдущей версии. Для Windows требуется Microsoft Edge WebView2 Runtime. Установщик Windows выпуска 3.2.1 не имеет цифровой подписи издателя.
 
 [Скачать ролик «Бытие 2» с инструментальной музыкой (MP4, 20 секунд)](https://github.com/Fantazmus/svet-pisaniya/releases/download/v3.2.0/Svet-Pisaniya-Genesis-2-Music.mp4)
 
